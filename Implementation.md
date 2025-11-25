@@ -19,7 +19,8 @@
 
 ### File Formats
 **CSV Format:**    
-        Category,Value,Question,OptionA,OptionB,OptionC,OptionD,CorrectAnswer
+
+    Category,Value,Question,OptionA,OptionB,OptionC,OptionD,CorrectAnswer
     Science,100,What is H2O?,Oxygen,Water,Hydrogen,Gold,B
 
 
