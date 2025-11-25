@@ -1,3 +1,3 @@
-## Please see this link to a video demonstration of our gameplay!
+## Please see this link to a video demo of our gameplay!
 
 [Jeopardy GamePlay Demonstration](url)
