@@ -5,7 +5,7 @@
 
 **Members:**
 *   Marishel Lochan (81603xxxx): Leader & Elite Coder
-*   Huzayfah Hosein (81603xxxx): Design Master
+*   Shaybah Huzayfah Hosein (81603xxxx): Design Master
 *   Aaron Sookoo (816039993): Secretary
 
 ## Scopes of Work
