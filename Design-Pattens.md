@@ -1,4 +1,4 @@
-# Design Patterns
+# Design Patterns in our Application!
 
 # Patterns Implemented
 
