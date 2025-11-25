@@ -1,6 +1,6 @@
-# Design Patterns in our Application!
+## Design Patterns in our Application!
 
-# Patterns Implemented
+## Patterns Implemented
 
 ### 1) The Singleton Pattern
 Use: Game.java, PlayerTurnManager.java, GameData.java, EventLogger.java
